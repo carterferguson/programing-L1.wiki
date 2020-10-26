@@ -14,15 +14,16 @@ How do you play the game/ controls?
 What sprites are involved?  
 
  -ships 
-
+ 
 How does each sprite behave?  
-
+- basic no animation
  
 
 What variables/ constants will you need?  
 -size of player
 -bullet 
--array for enemys
+-array for enemies
 - and true/false for other funcs
+-playermove 
 
 Update the sprite behavior to be pseudo code with conditions and vars  
