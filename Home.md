@@ -25,5 +25,5 @@ What variables/ constants will you need?
 -array for enemies
 - and true/false for other funcs
 -playermove 
-
+- The respective number codes for key inputs
 Update the sprite behavior to be pseudo code with conditions and vars  
